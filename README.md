@@ -12,7 +12,10 @@ A crisp, lightweight, one-tap 2.5D isometric arcade stacking game built natively
 - **Full-Tower Showcase**: Zooms out smoothly on Game Over so you can admire your colorful monument from base to peak.
 
 ## Install on Android
-Download the latest signed APK from the **Releases** section of this repository, tap the downloaded `.apk` file on your Android phone, and allow installing from your browser/files app if prompted.
+1. Download the signed APK directly on your Android phone:
+   **[Download StackSurge-v1.0.0.apk](https://github.com/qasim0909/stack-surge/raw/main/releases/StackSurge-v1.0.0.apk)**
+2. Tap the downloaded `StackSurge-v1.0.0.apk` file in your notification bar or Files app.
+3. If prompted, allow installing unknown apps from your browser/Files app, then tap **Install**.
 
 ## Build From Source
 Requires JDK 11+ and Android SDK (`build-tools;35.0.0`, `platforms;android-35`):
